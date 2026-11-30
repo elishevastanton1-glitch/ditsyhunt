@@ -229,20 +229,29 @@ footer a{color:var(--lime)}
 
 <script>
 /* ============ EDIT THIS EACH WEEK ============ */
-const WEEK_LABEL = "This week: 23 to 29 November";
+const WEEK_LABEL = "This week: 30 November to 6 December";
 const SALES = [
-  {day:"Mon to Tue", date:"23 to 24 Nov", time:"9am to 8pm", brand:"Oceanus, Vivienne Westwood Archive & Desmond & Dempsey Sample Sale", area:"central", kinds:["womenswear"], place:"18 Fitzhardinge Street, W1H 6EQ", tag:"free, register first", link:"https://www.eventbrite.co.uk/e/oceanus-vivienne-westwood-archive-desmond-dempsey-sample-sale-tickets-2005057271273"},
-  {day:"Wed to Mon", date:"25 to 30 Nov", time:"", brand:"Style Fuel Christmas Bazaar & Sample Sale", area:"central", kinds:["womenswear"], place:"193-195 City Road, EC1V 1JN", tag:"free entry", link:""},
-  {day:"Thu to Sun", date:"26 to 29 Nov", time:"Thu 11am to 8pm, Fri 11am to 7pm, Sat 11am to 6pm, Sun 12pm to 5pm", brand:"Hunter Sample Sale", area:"east", kinds:["shoes"], place:"The Box, 4-6 Ram Place, E9 6LT", tag:"up to 80% off", link:"https://thebox-london.com/products/2611-hunter"},
-  {day:"Thu to Sun", date:"26 to 29 Nov", time:"9am to 8pm", brand:"Andrea Iyamah Sample Sale", area:"central", kinds:["womenswear"], place:"18 Fitzhardinge Street, W1H 6EQ", tag:"swimwear, free entry", link:"https://www.eventbrite.co.uk/e/andrea-iyamah-sample-sale-tickets-2004980459527"},
+  {day:"Wed to Fri", date:"2 to 4 Dec", time:"Wed and Thu 9am to 7:45pm, Fri 8:45am to 1:30pm", brand:"Manolo Blahnik Private Sale", area:"central", kinds:["shoes"], place:"Showcase, 12 Regent Street, St James's, SW1Y 4PE", tag:"booking required", link:"https://www.showcase.co/event/manolo-blahnik-dec26-uk-rs/"},
+  {day:"Thu", date:"3 Dec", time:"8am to 8pm", brand:"William Crabtree & Tateossian Sample Sale", area:"central", kinds:["accessories","menswear"], place:"The Music Room, 58 Davies Street, W1K 5JF", tag:"one day only", link:""},
+  {day:"Thu to Fri", date:"3 to 4 Dec", time:"Thu from 8am, Fri until 7pm", brand:"Thom Sweeney Sample Sale", area:"central", kinds:["menswear"], place:"The Music Room, 58 Davies Street, W1K 5JF", tag:"", link:""},
+  {day:"Thu to Fri", date:"3 to 4 Dec", time:"Thu 12pm to 6pm, Fri 10am to 6pm", brand:"TCB Agency London Sample Sale", area:"east", kinds:[], place:"Unit 54 Chocolate Studios, 7 Shepherdess Place, N1 7LJ", tag:"exclusive samples", link:"https://www.eventbrite.com/e/sample-sale-tickets-2005203387310"},
+  {day:"Fri to Sun", date:"4 to 6 Dec", time:"", brand:"G.H.Bass, Oliver Spencer & NN.07 Sample Sale", area:"", kinds:["menswear","shoes"], place:"The Box, London", tag:"", link:"https://thebox-london.com/products/2612-ghb-os-nn07"},
+  {day:"Sat", date:"5 Dec", time:"10am to 4pm, hourly slots", brand:"The Bridal Remedy Bridal Outlet Pop-Up", area:"south", kinds:["bridal"], place:"Parkhall Business Centre, 40 Martell Road, SE21 8EN", tag:"book a slot", link:"https://www.eventbrite.co.uk/e/the-bridal-remedy-bridal-outlet-pop-up-5th-december-sample-sale-tickets-2003932507073"},
+  {day:"Sat to Sun", date:"5 to 6 Dec", time:"Sat 9am to 4pm, Sun 10am to 2pm", brand:"Henry Holland Studio Sample Sale", area:"east", kinds:[], place:"Amhurst Road, Hackney, E8 1JH", tag:"ceramics, 50% off", link:"https://www.eventbrite.co.uk/e/henry-holland-studio-sample-sale-tickets-2005296326293"},
 ];
 const UPCOMING = [
-  {day:"Wed to Fri", date:"2 to 4 Dec", time:"Wed and Thu 9am to 7:45pm, Fri 8:45am to 1:30pm", brand:"Manolo Blahnik Private Sale", area:"central", kinds:["shoes"], place:"Showcase, 12 Regent Street, St James's, SW1Y 4PE", tag:"booking required", link:"https://www.showcase.co/event/manolo-blahnik-dec26-uk-rs/"},
-  {day:"Sat", date:"5 Dec", time:"10am to 4pm, hourly slots", brand:"The Bridal Remedy Bridal Outlet Pop-Up", area:"south", kinds:["bridal"], place:"Parkhall Business Centre, 40 Martell Road, SE21 8EN", tag:"book a slot", link:"https://www.eventbrite.co.uk/e/the-bridal-remedy-bridal-outlet-pop-up-5th-december-sample-sale-tickets-2003932507073"},
+  {day:"Wed to Thu", date:"9 to 10 Dec", time:"from 9am", brand:"Linda Farrow Sample Sale", area:"central", kinds:["accessories"], place:"18 Fitzhardinge Street, W1H 6EQ", tag:"sunglasses, up to 90% off", link:"https://www.eventbrite.co.uk/d/united-kingdom--london/sample-sale/"},
+  {day:"Wed to Sat", date:"9 to 12 Dec", time:"", brand:"James Perse Sample Sale", area:"", kinds:["womenswear","menswear"], place:"The Box, London", tag:"", link:"https://thebox-london.com/products/2612-jp"},
+  {day:"Fri to Sat", date:"11 to 12 Dec", time:"", brand:"Richard Quinn Sample Sale", area:"", kinds:["womenswear"], place:"The Box, London", tag:"", link:"https://thebox-london.com/products/richard-quinn-sample-sale"},
 ];
 const SUBSTACK_URL = "https://ditsyhunt.substack.com/"; // paste your Substack link here when it is ready
 const SUBMIT_LINK = "https://docs.google.com/forms/d/e/1FAIpQLScpoGth3Eqv2leL50pmNeCI43DKx7j7wrDVdazpTfK-wgGE6A/viewform";
 const PAST = [
+  {brand:"Style Fuel Christmas Bazaar", date:"25 to 30 Nov"},
+  {brand:"Galvan Archive Sale", date:"27 to 29 Nov"},
+  {brand:"Hunter", date:"26 to 29 Nov"},
+  {brand:"Andrea Iyamah", date:"26 to 29 Nov"},
+  {brand:"Oceanus, Vivienne Westwood Archive & Desmond & Dempsey", date:"23 to 24 Nov"},
   {brand:"Joseph Cheaney & Sons", date:"17 to 22 Nov"},
   {brand:"Wax London & Fred Perry", date:"19 to 22 Nov"},
   {brand:"Alex Monroe", date:"21 Nov"},
@@ -256,15 +265,15 @@ const PAST = [
   {brand:"Emilia Wickstead", date:"12 Nov"},
   {brand:"Oliver Brown Chelsea", date:"11 to 12 Nov"},
   {brand:"Needle & Thread", date:"10 to 11 Nov"},
-  {brand:"Heidi Klein", date:"10 to 11 Nov"},
-  {brand:"Shrimps, Aligne & Neous", date:"7 to 8 Nov"},
-  {brand:"House of Hackney", date:"6 to 8 Nov"},
-  {brand:"The Great Divide", date:"6 to 8 Nov"},
-  {brand:"Ted Baker & Florere", date:"6 to 7 Nov"},
 ];
 const TOP_PICKS = ["Indoor snowfall at Seven Dials Market"];
 const PICK_NOTES = {"PURITO at Skin Cupid": "Free minis with spend", "Indoor snowfall at Seven Dials Market": "Snowfall at 3pm and 8pm daily", "Needle & Thread Sample Sale": "Gorgeous dresses and gowns"}; // optional one-liner under a pick // brand names, written exactly as in the lists
 const FINDS = [
+  {title:"Rodial at Selfridges", note:"A free goodie bag at the launch of Rodial's new Selfridges counter. Tue 1 Dec, 10am to 12pm. Ticket needed.", date:"1 Dec", place:"Selfridges, Oxford Street", label:"Get a ticket", link:"https://www.eventbrite.co.uk/e/rodial-new-counter-launch-selfridges-goodie-bag-access-tickets-2005479709798"},
+  {title:"Dior Sweet Atelier of Dreams", note:"A gingerbread-inspired Christmas pop-up with limited-edition Dior beauty and treats with purchase. 1 Dec to 3 Jan, booking recommended.", date:"1 Dec to 3 Jan", place:"The Corner Shop, Selfridges", label:"See details", link:"https://www.dior.com/en_gb/beauty/page/popup-selfridges.html"},
+  {title:"Nike Hybrid RN experience", note:"A free drop-in training experience with speed and strength challenges, and a gift for trying the shoes. Thu 3 and Sat 5 Dec, Battersea Power Station.", date:"3 and 5 Dec", place:"Battersea Power Station", label:"See details", link:"https://www.nike.com/gb/experiences/events/details/85123"},
+  {title:"CAIA Cosmetics pop-up", note:"The brand's first UK pop-up, with colour matching from their makeup artist. 4 to 6 Dec in Soho. First 100 on Friday get a gift with purchase.", date:"4 to 6 Dec", place:"15 Bateman Street, Soho", label:"See details", link:"https://www.instagram.com/p/DfSPvtiIE_J/"},
+  {title:"Neal's Yard Remedies 45th birthday", note:"A free birthday goodie bag worth £50+ for the first 45 customers spending £25 in each store, plus drop-in workshops. Sat 5 Dec.", date:"5 Dec", place:"Covent Garden, Spitalfields and Westfield", label:"See details", link:"https://www.instagram.com/p/DgNm6j2l_Fn/"},
   {title:"Indoor snowfall at Seven Dials Market", note:"Indoor snowfall twice a day, at 3pm and 8pm, all through the festive season. 13 Nov to 31 Dec, Covent Garden.", date:"13 Nov to 31 Dec", place:"Seven Dials Market, Covent Garden", label:"See details", link:"https://londonpopupcalendar.com/events/seven-dials-market-indoor-snowfall/"},
   {title:"Fashion week runway and market", note:"Independent brands on the runway plus a pop-up market. Sat 20 Feb 2027, Kingsland Rd.", link:"https://www.eventbrite.com/e/fashion-show-during-london-fashion-week-tickets-1971483253482"},
 ];
